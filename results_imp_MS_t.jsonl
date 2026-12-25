@@ -1,0 +1,2 @@
+{"dataset": "Letter", "split": 0, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.7771198921810325, "acc": 0.7783333333333333, "coverage": 25, "ranks": [0, 17, 8]}
+{"dataset": "Letter", "split": 0, "kset": "MS", "method": "DCLR-J-OvO", "C": 100, "f1": 0.8425481830888348, "acc": 0.8433333333333334}

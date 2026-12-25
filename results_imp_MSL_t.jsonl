@@ -1,0 +1,12 @@
+{"dataset": "Iris", "split": 0, "kset": "MSL", "method": "AvgMKL-SVC", "C": 1, "f1": 0.9777530589543938, "acc": 0.9777777777777777, "beta": [0.25, 0.25, 0.25, 0.25]}
+{"dataset": "Iris", "split": 0, "kset": "MSL", "method": "AlignMKL-SVC", "C": 1, "f1": 0.9777530589543938, "acc": 0.9777777777777777, "beta": [0.2567534480901397, 0.26049406524997426, 0.2137626481797911, 0.268989838480095]}
+{"dataset": "Iris", "split": 0, "kset": "MSL", "method": "Shared-MVK", "C": 10, "f1": 0.9777530589543938, "acc": 0.9777777777777777, "coverage": 2, "ranks": [2, 2, 2, 2]}
+{"dataset": "Iris", "split": 0, "kset": "MSL", "method": "DCLR-J", "C": 100, "f1": 0.9777530589543938, "acc": 0.9777777777777777, "coverage": 2, "ranks": [1, 1, 0, 0]}
+{"dataset": "Iris", "split": 0, "kset": "MSL", "method": "DCLR-AJ", "C": 100, "f1": 0.9777530589543938, "acc": 0.9777777777777777, "coverage": 2, "ranks": [0, 2, 0, 0]}
+{"dataset": "Iris", "split": 0, "kset": "MSL", "method": "DCLR-J-OvO", "C": 10, "f1": 1.0, "acc": 1.0}
+{"dataset": "Letter", "split": 0, "kset": "MSL", "method": "AvgMKL-SVC", "C": 10, "f1": 0.8464149558585307, "acc": 0.8466666666666667, "beta": [0.25, 0.25, 0.25, 0.25]}
+{"dataset": "Letter", "split": 0, "kset": "MSL", "method": "AlignMKL-SVC", "C": 100, "f1": 0.8423698584136228, "acc": 0.8416666666666667, "beta": [0.21558810985553015, 0.25555444202747024, 0.2800782127357288, 0.24877923538127075]}
+{"dataset": "Letter", "split": 0, "kset": "MSL", "method": "Shared-MVK", "C": 1000, "f1": 0.8071906447107661, "acc": 0.81, "coverage": 25, "ranks": [25, 25, 25, 25]}
+{"dataset": "Letter", "split": 0, "kset": "MSL", "method": "DCLR-J", "C": 1000, "f1": 0.7643011727986205, "acc": 0.765, "coverage": 25, "ranks": [7, 6, 6, 6]}
+{"dataset": "Letter", "split": 0, "kset": "MSL", "method": "DCLR-AJ", "C": 1000, "f1": 0.7682702645362158, "acc": 0.7683333333333333, "coverage": 25, "ranks": [0, 17, 8, 0]}
+{"dataset": "Letter", "split": 0, "kset": "MSL", "method": "DCLR-J-OvO", "C": 100, "f1": 0.8414195974772979, "acc": 0.8416666666666667}

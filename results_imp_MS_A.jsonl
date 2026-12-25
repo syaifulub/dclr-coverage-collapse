@@ -1,0 +1,120 @@
+{"dataset": "Letter", "split": 0, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.7771198921810325, "acc": 0.7783333333333333, "coverage": 25, "ranks": [0, 17, 8]}
+{"dataset": "Letter", "split": 0, "kset": "MS", "method": "DCLR-J-OvO", "C": 100, "f1": 0.8425481830888348, "acc": 0.8433333333333334}
+{"dataset": "Letter", "split": 1, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.8299208398257554, "acc": 0.83, "coverage": 25, "ranks": [0, 17, 8]}
+{"dataset": "Letter", "split": 1, "kset": "MS", "method": "DCLR-J-OvO", "C": 10, "f1": 0.8456619859263422, "acc": 0.845}
+{"dataset": "Letter", "split": 2, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.8134331061311937, "acc": 0.8133333333333334, "coverage": 25, "ranks": [0, 18, 7]}
+{"dataset": "Letter", "split": 2, "kset": "MS", "method": "DCLR-J-OvO", "C": 10, "f1": 0.849441025090608, "acc": 0.85}
+{"dataset": "Letter", "split": 3, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.8360159530327963, "acc": 0.84, "coverage": 25, "ranks": [0, 17, 8]}
+{"dataset": "Letter", "split": 3, "kset": "MS", "method": "DCLR-J-OvO", "C": 10, "f1": 0.8639033501600861, "acc": 0.865}
+{"dataset": "Letter", "split": 4, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.8017815932786999, "acc": 0.8016666666666666, "coverage": 25, "ranks": [0, 17, 8]}
+{"dataset": "Letter", "split": 4, "kset": "MS", "method": "DCLR-J-OvO", "C": 100, "f1": 0.8443005508354668, "acc": 0.845}
+{"dataset": "Letter", "split": 5, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.8239294966183154, "acc": 0.8233333333333334, "coverage": 25, "ranks": [0, 17, 8]}
+{"dataset": "Letter", "split": 5, "kset": "MS", "method": "DCLR-J-OvO", "C": 10, "f1": 0.8429049017460662, "acc": 0.8416666666666667}
+{"dataset": "Letter", "split": 6, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.8054609080650523, "acc": 0.8066666666666666, "coverage": 25, "ranks": [0, 18, 7]}
+{"dataset": "Letter", "split": 6, "kset": "MS", "method": "DCLR-J-OvO", "C": 100, "f1": 0.8516692825792771, "acc": 0.8533333333333334}
+{"dataset": "Letter", "split": 7, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.8075228296842721, "acc": 0.8066666666666666, "coverage": 25, "ranks": [0, 17, 8]}
+{"dataset": "Letter", "split": 7, "kset": "MS", "method": "DCLR-J-OvO", "C": 10, "f1": 0.8537558758894801, "acc": 0.8533333333333334}
+{"dataset": "Letter", "split": 8, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.8128077148298904, "acc": 0.815, "coverage": 25, "ranks": [0, 20, 5]}
+{"dataset": "Letter", "split": 8, "kset": "MS", "method": "DCLR-J-OvO", "C": 100, "f1": 0.8501045656375256, "acc": 0.8516666666666667}
+{"dataset": "Letter", "split": 9, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.8043843933279167, "acc": 0.805, "coverage": 25, "ranks": [0, 17, 8]}
+{"dataset": "Letter", "split": 9, "kset": "MS", "method": "DCLR-J-OvO", "C": 100, "f1": 0.846717286185108, "acc": 0.8466666666666667}
+{"dataset": "Vowel", "split": 0, "kset": "MS", "method": "DCLR-AJ", "C": 100, "f1": 0.949388050786444, "acc": 0.9494949494949495, "coverage": 10, "ranks": [0, 5, 5]}
+{"dataset": "Vowel", "split": 0, "kset": "MS", "method": "DCLR-J-OvO", "C": 10, "f1": 0.9898885848285506, "acc": 0.98989898989899}
+{"dataset": "Vowel", "split": 1, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.9729089092725456, "acc": 0.9730639730639731, "coverage": 10, "ranks": [0, 3, 7]}
+{"dataset": "Vowel", "split": 1, "kset": "MS", "method": "DCLR-J-OvO", "C": 100, "f1": 0.9728871193274974, "acc": 0.9730639730639731}
+{"dataset": "Vowel", "split": 2, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.9762857784449956, "acc": 0.9764309764309764, "coverage": 10, "ranks": [0, 4, 6]}
+{"dataset": "Vowel", "split": 2, "kset": "MS", "method": "DCLR-J-OvO", "C": 100, "f1": 0.9899545565926356, "acc": 0.98989898989899}
+{"dataset": "Vowel", "split": 3, "kset": "MS", "method": "DCLR-AJ", "C": 100, "f1": 0.9865227365227366, "acc": 0.9865319865319865, "coverage": 10, "ranks": [0, 4, 6]}
+{"dataset": "Vowel", "split": 3, "kset": "MS", "method": "DCLR-J-OvO", "C": 100, "f1": 0.9932567432567432, "acc": 0.9932659932659933}
+{"dataset": "Vowel", "split": 4, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.972965707037897, "acc": 0.9730639730639731, "coverage": 10, "ranks": [0, 4, 6]}
+{"dataset": "Vowel", "split": 4, "kset": "MS", "method": "DCLR-J-OvO", "C": 100, "f1": 0.9966318415718072, "acc": 0.9966329966329966}
+{"dataset": "Vowel", "split": 5, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.9865794582775717, "acc": 0.9865319865319865, "coverage": 10, "ranks": [0, 4, 6]}
+{"dataset": "Vowel", "split": 5, "kset": "MS", "method": "DCLR-J-OvO", "C": 10, "f1": 0.983145328085294, "acc": 0.9831649831649831}
+{"dataset": "Vowel", "split": 6, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.9829805646190949, "acc": 0.9831649831649831, "coverage": 10, "ranks": [0, 3, 7]}
+{"dataset": "Vowel", "split": 6, "kset": "MS", "method": "DCLR-J-OvO", "C": 100, "f1": 0.9864995589937042, "acc": 0.9865319865319865}
+{"dataset": "Vowel", "split": 7, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.9657876857276514, "acc": 0.9663299663299664, "coverage": 10, "ranks": [0, 3, 7]}
+{"dataset": "Vowel", "split": 7, "kset": "MS", "method": "DCLR-J-OvO", "C": 100, "f1": 0.9762944126580492, "acc": 0.9764309764309764}
+{"dataset": "Vowel", "split": 8, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.9796449438967852, "acc": 0.9797979797979798, "coverage": 10, "ranks": [0, 4, 6]}
+{"dataset": "Vowel", "split": 8, "kset": "MS", "method": "DCLR-J-OvO", "C": 100, "f1": 0.9897527606083756, "acc": 0.98989898989899}
+{"dataset": "Vowel", "split": 9, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.9864613945231443, "acc": 0.9865319865319865, "coverage": 10, "ranks": [0, 4, 6]}
+{"dataset": "Vowel", "split": 9, "kset": "MS", "method": "DCLR-J-OvO", "C": 10, "f1": 0.9932636831436146, "acc": 0.9932659932659933}
+{"dataset": "Digits", "split": 0, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.9759554180224624, "acc": 0.975925925925926, "coverage": 9, "ranks": [0, 9, 0]}
+{"dataset": "Digits", "split": 0, "kset": "MS", "method": "DCLR-J-OvO", "C": 10, "f1": 0.9777194585807212, "acc": 0.9777777777777777}
+{"dataset": "Digits", "split": 1, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.970307552555259, "acc": 0.9703703703703703, "coverage": 9, "ranks": [0, 9, 0]}
+{"dataset": "Digits", "split": 1, "kset": "MS", "method": "DCLR-J-OvO", "C": 1, "f1": 0.9702619221253542, "acc": 0.9703703703703703}
+{"dataset": "Digits", "split": 2, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.9736091044759609, "acc": 0.9740740740740741, "coverage": 9, "ranks": [0, 9, 0]}
+{"dataset": "Digits", "split": 2, "kset": "MS", "method": "DCLR-J-OvO", "C": 10, "f1": 0.9792086508699251, "acc": 0.9796296296296296}
+{"dataset": "Digits", "split": 3, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.974014680234778, "acc": 0.9740740740740741, "coverage": 9, "ranks": [0, 9, 0]}
+{"dataset": "Digits", "split": 3, "kset": "MS", "method": "DCLR-J-OvO", "C": 10, "f1": 0.9775854252513725, "acc": 0.9777777777777777}
+{"dataset": "Digits", "split": 4, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.9832190276498775, "acc": 0.9833333333333333, "coverage": 9, "ranks": [0, 9, 0]}
+{"dataset": "Digits", "split": 4, "kset": "MS", "method": "DCLR-J-OvO", "C": 10, "f1": 0.9831770976299483, "acc": 0.9833333333333333}
+{"dataset": "Digits", "split": 5, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.9722267994589269, "acc": 0.9722222222222222, "coverage": 9, "ranks": [0, 9, 0]}
+{"dataset": "Digits", "split": 5, "kset": "MS", "method": "DCLR-J-OvO", "C": 10, "f1": 0.9794857005185913, "acc": 0.9796296296296296}
+{"dataset": "Digits", "split": 6, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.9777872235475826, "acc": 0.9777777777777777, "coverage": 9, "ranks": [0, 9, 0]}
+{"dataset": "Digits", "split": 6, "kset": "MS", "method": "DCLR-J-OvO", "C": 1, "f1": 0.9759012711476114, "acc": 0.975925925925926}
+{"dataset": "Digits", "split": 7, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.9816624253071395, "acc": 0.9814814814814815, "coverage": 9, "ranks": [0, 9, 0]}
+{"dataset": "Digits", "split": 7, "kset": "MS", "method": "DCLR-J-OvO", "C": 10, "f1": 0.983346987266931, "acc": 0.9833333333333333}
+{"dataset": "Digits", "split": 8, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.9795909146277522, "acc": 0.9796296296296296, "coverage": 9, "ranks": [0, 9, 0]}
+{"dataset": "Digits", "split": 8, "kset": "MS", "method": "DCLR-J-OvO", "C": 10, "f1": 0.9815171202372179, "acc": 0.9814814814814815}
+{"dataset": "Digits", "split": 9, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.9870436219154513, "acc": 0.987037037037037, "coverage": 9, "ranks": [0, 9, 0]}
+{"dataset": "Digits", "split": 9, "kset": "MS", "method": "DCLR-J-OvO", "C": 10, "f1": 0.9907372196207233, "acc": 0.9907407407407407}
+{"dataset": "Glass", "split": 0, "kset": "MS", "method": "DCLR-AJ", "C": 100, "f1": 0.5736287086896843, "acc": 0.7076923076923077, "coverage": 5, "ranks": [0, 2, 3]}
+{"dataset": "Glass", "split": 0, "kset": "MS", "method": "DCLR-J-OvO", "C": 100, "f1": 0.6472869674185463, "acc": 0.6615384615384615}
+{"dataset": "Glass", "split": 1, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.6366013071895424, "acc": 0.7076923076923077, "coverage": 5, "ranks": [0, 2, 3]}
+{"dataset": "Glass", "split": 1, "kset": "MS", "method": "DCLR-J-OvO", "C": 100, "f1": 0.6668429822521894, "acc": 0.7230769230769231}
+{"dataset": "Glass", "split": 2, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.6687710437710438, "acc": 0.7384615384615385, "coverage": 5, "ranks": [0, 2, 3]}
+{"dataset": "Glass", "split": 2, "kset": "MS", "method": "DCLR-J-OvO", "C": 10, "f1": 0.580905695611578, "acc": 0.6923076923076923}
+{"dataset": "Glass", "split": 3, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.6277116402116402, "acc": 0.676923076923077, "coverage": 5, "ranks": [0, 2, 3]}
+{"dataset": "Glass", "split": 3, "kset": "MS", "method": "DCLR-J-OvO", "C": 100, "f1": 0.6298148148148148, "acc": 0.6923076923076923}
+{"dataset": "Glass", "split": 4, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.6550809212573918, "acc": 0.676923076923077, "coverage": 5, "ranks": [0, 2, 3]}
+{"dataset": "Glass", "split": 4, "kset": "MS", "method": "DCLR-J-OvO", "C": 100, "f1": 0.6599308229924404, "acc": 0.6923076923076923}
+{"dataset": "Glass", "split": 5, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.6248991844799936, "acc": 0.6923076923076923, "coverage": 5, "ranks": [0, 2, 3]}
+{"dataset": "Glass", "split": 5, "kset": "MS", "method": "DCLR-J-OvO", "C": 100, "f1": 0.7274074074074074, "acc": 0.7230769230769231}
+{"dataset": "Glass", "split": 6, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.6904228358009871, "acc": 0.7384615384615385, "coverage": 5, "ranks": [0, 2, 3]}
+{"dataset": "Glass", "split": 6, "kset": "MS", "method": "DCLR-J-OvO", "C": 100, "f1": 0.715422835800987, "acc": 0.7384615384615385}
+{"dataset": "Glass", "split": 7, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.5538609782030834, "acc": 0.7076923076923077, "coverage": 5, "ranks": [0, 2, 3]}
+{"dataset": "Glass", "split": 7, "kset": "MS", "method": "DCLR-J-OvO", "C": 100, "f1": 0.6260237428304655, "acc": 0.6923076923076923}
+{"dataset": "Glass", "split": 8, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.49315958267364923, "acc": 0.6, "coverage": 5, "ranks": [0, 2, 3]}
+{"dataset": "Glass", "split": 8, "kset": "MS", "method": "DCLR-J-OvO", "C": 100, "f1": 0.5367848105425744, "acc": 0.6153846153846154}
+{"dataset": "Glass", "split": 9, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.7201129839427712, "acc": 0.6923076923076923, "coverage": 5, "ranks": [0, 2, 3]}
+{"dataset": "Glass", "split": 9, "kset": "MS", "method": "DCLR-J-OvO", "C": 100, "f1": 0.6905779405779405, "acc": 0.6615384615384615}
+{"dataset": "Iris", "split": 0, "kset": "MS", "method": "DCLR-AJ", "C": 10, "f1": 0.9555555555555556, "acc": 0.9555555555555556, "coverage": 2, "ranks": [0, 2, 0]}
+{"dataset": "Iris", "split": 0, "kset": "MS", "method": "DCLR-J-OvO", "C": 10, "f1": 1.0, "acc": 1.0}
+{"dataset": "Iris", "split": 1, "kset": "MS", "method": "DCLR-AJ", "C": 100, "f1": 0.9555555555555556, "acc": 0.9555555555555556, "coverage": 2, "ranks": [0, 2, 0]}
+{"dataset": "Iris", "split": 1, "kset": "MS", "method": "DCLR-J-OvO", "C": 10, "f1": 0.9555555555555556, "acc": 0.9555555555555556}
+{"dataset": "Iris", "split": 2, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.9555555555555556, "acc": 0.9555555555555556, "coverage": 2, "ranks": [0, 1, 1]}
+{"dataset": "Iris", "split": 2, "kset": "MS", "method": "DCLR-J-OvO", "C": 10, "f1": 0.9555555555555556, "acc": 0.9555555555555556}
+{"dataset": "Iris", "split": 3, "kset": "MS", "method": "DCLR-AJ", "C": 100, "f1": 0.9777530589543938, "acc": 0.9777777777777777, "coverage": 2, "ranks": [0, 2, 0]}
+{"dataset": "Iris", "split": 3, "kset": "MS", "method": "DCLR-J-OvO", "C": 10, "f1": 0.9777530589543938, "acc": 0.9777777777777777}
+{"dataset": "Iris", "split": 4, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.9555555555555556, "acc": 0.9555555555555556, "coverage": 2, "ranks": [0, 1, 1]}
+{"dataset": "Iris", "split": 4, "kset": "MS", "method": "DCLR-J-OvO", "C": 10, "f1": 0.9555555555555556, "acc": 0.9555555555555556}
+{"dataset": "Iris", "split": 5, "kset": "MS", "method": "DCLR-AJ", "C": 100, "f1": 0.9553571428571429, "acc": 0.9555555555555556, "coverage": 2, "ranks": [0, 2, 0]}
+{"dataset": "Iris", "split": 5, "kset": "MS", "method": "DCLR-J-OvO", "C": 10, "f1": 0.9553571428571429, "acc": 0.9555555555555556}
+{"dataset": "Iris", "split": 6, "kset": "MS", "method": "DCLR-AJ", "C": 10, "f1": 0.8887652947719689, "acc": 0.8888888888888888, "coverage": 2, "ranks": [0, 1, 1]}
+{"dataset": "Iris", "split": 6, "kset": "MS", "method": "DCLR-J-OvO", "C": 1, "f1": 0.9332591768631814, "acc": 0.9333333333333333}
+{"dataset": "Iris", "split": 7, "kset": "MS", "method": "DCLR-AJ", "C": 100, "f1": 0.9777530589543938, "acc": 0.9777777777777777, "coverage": 2, "ranks": [0, 2, 0]}
+{"dataset": "Iris", "split": 7, "kset": "MS", "method": "DCLR-J-OvO", "C": 10, "f1": 0.9777530589543938, "acc": 0.9777777777777777}
+{"dataset": "Iris", "split": 8, "kset": "MS", "method": "DCLR-AJ", "C": 10, "f1": 0.9555555555555556, "acc": 0.9555555555555556, "coverage": 2, "ranks": [0, 2, 0]}
+{"dataset": "Iris", "split": 8, "kset": "MS", "method": "DCLR-J-OvO", "C": 10, "f1": 0.9555555555555556, "acc": 0.9555555555555556}
+{"dataset": "Iris", "split": 9, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.9332591768631814, "acc": 0.9333333333333333, "coverage": 2, "ranks": [0, 2, 0]}
+{"dataset": "Iris", "split": 9, "kset": "MS", "method": "DCLR-J-OvO", "C": 10, "f1": 0.9332591768631814, "acc": 0.9333333333333333}
+{"dataset": "Wine", "split": 0, "kset": "MS", "method": "DCLR-AJ", "C": 10, "f1": 1.0, "acc": 1.0, "coverage": 2, "ranks": [0, 2, 0]}
+{"dataset": "Wine", "split": 0, "kset": "MS", "method": "DCLR-J-OvO", "C": 1, "f1": 1.0, "acc": 1.0}
+{"dataset": "Wine", "split": 1, "kset": "MS", "method": "DCLR-AJ", "C": 10, "f1": 0.9807538091419407, "acc": 0.9814814814814815, "coverage": 2, "ranks": [0, 2, 0]}
+{"dataset": "Wine", "split": 1, "kset": "MS", "method": "DCLR-J-OvO", "C": 1, "f1": 1.0, "acc": 1.0}
+{"dataset": "Wine", "split": 2, "kset": "MS", "method": "DCLR-AJ", "C": 100, "f1": 0.9827242524916944, "acc": 0.9814814814814815, "coverage": 2, "ranks": [0, 2, 0]}
+{"dataset": "Wine", "split": 2, "kset": "MS", "method": "DCLR-J-OvO", "C": 1, "f1": 0.9827242524916944, "acc": 0.9814814814814815}
+{"dataset": "Wine", "split": 3, "kset": "MS", "method": "DCLR-AJ", "C": 10, "f1": 0.94499815430048, "acc": 0.9444444444444444, "coverage": 2, "ranks": [0, 2, 0]}
+{"dataset": "Wine", "split": 3, "kset": "MS", "method": "DCLR-J-OvO", "C": 1, "f1": 0.981117230527144, "acc": 0.9814814814814815}
+{"dataset": "Wine", "split": 4, "kset": "MS", "method": "DCLR-AJ", "C": 100, "f1": 0.9827242524916944, "acc": 0.9814814814814815, "coverage": 2, "ranks": [0, 2, 0]}
+{"dataset": "Wine", "split": 4, "kset": "MS", "method": "DCLR-J-OvO", "C": 1, "f1": 1.0, "acc": 1.0}
+{"dataset": "Wine", "split": 5, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.981117230527144, "acc": 0.9814814814814815, "coverage": 2, "ranks": [0, 2, 0]}
+{"dataset": "Wine", "split": 5, "kset": "MS", "method": "DCLR-J-OvO", "C": 1, "f1": 0.981117230527144, "acc": 0.9814814814814815}
+{"dataset": "Wine", "split": 6, "kset": "MS", "method": "DCLR-AJ", "C": 100, "f1": 1.0, "acc": 1.0, "coverage": 2, "ranks": [0, 2, 0]}
+{"dataset": "Wine", "split": 6, "kset": "MS", "method": "DCLR-J-OvO", "C": 1, "f1": 1.0, "acc": 1.0}
+{"dataset": "Wine", "split": 7, "kset": "MS", "method": "DCLR-AJ", "C": 10, "f1": 0.9807538091419407, "acc": 0.9814814814814815, "coverage": 2, "ranks": [0, 2, 0]}
+{"dataset": "Wine", "split": 7, "kset": "MS", "method": "DCLR-J-OvO", "C": 1, "f1": 1.0, "acc": 1.0}
+{"dataset": "Wine", "split": 8, "kset": "MS", "method": "DCLR-AJ", "C": 1000, "f1": 0.981117230527144, "acc": 0.9814814814814815, "coverage": 2, "ranks": [0, 2, 0]}
+{"dataset": "Wine", "split": 8, "kset": "MS", "method": "DCLR-J-OvO", "C": 1, "f1": 0.9625, "acc": 0.9629629629629629}
+{"dataset": "Wine", "split": 9, "kset": "MS", "method": "DCLR-AJ", "C": 100, "f1": 1.0, "acc": 1.0, "coverage": 2, "ranks": [0, 2, 0]}
+{"dataset": "Wine", "split": 9, "kset": "MS", "method": "DCLR-J-OvO", "C": 1, "f1": 1.0, "acc": 1.0}

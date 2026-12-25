@@ -1,0 +1,11 @@
+# Versions used to produce and to re-check the results (Python 3.13, CPU only).
+# The networks are implemented in NumPy; PyTorch is needed only to extract the CIFAR-100 embeddings.
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+pandas==3.0.5
+matplotlib==3.11.2
+# Only for extract_embeddings_local.py / extract_embeddings.py:
+# torch>=2.3
+# torchvision>=0.18
+# pillow>=10
