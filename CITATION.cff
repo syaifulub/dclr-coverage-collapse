@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article."
+repository-code: "https://github.com/syaifulub/dclr-coverage-collapse"
+title: "Coverage collapse of low-rank output heads: code and results"
+authors:
+  - family-names: Anam
+    given-names: Syaiful
+  - family-names: Mahanani
+    given-names: Dwi Mifta
+  - family-names: Md Rodzi
+    given-names: Zahari
+  - family-names: Mohamed Yusoff
+    given-names: Syarifah Adilah

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+out/
+uci_8_datasets/
+cifar100_emb/
+cifar20_emb/
+mv_caltech101/
+mv_nuswide/
+*.tar.gz
+*.pth
+*.mat
