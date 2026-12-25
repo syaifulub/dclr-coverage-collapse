@@ -2,7 +2,7 @@
 
 Code, seeds and split-level results for
 
-> S. Anam, D. M. Mahanani, Z. Md Rodzi, S. A. Mohamed Yusoff. *Coverage Collapse of Low-Rank Output Heads in
+> S. Anam, A. Zarkasi, N. E. Zamri, D. M. Mahanani, Z. Md Rodzi, S. A. Mohamed Yusoff. *Coverage Collapse of Low-Rank Output Heads in
 > Multiple-Kernel and Multi-Branch Neural Classifiers and Its Remedy by Complementary Output Subspaces.*
 > Submitted to Neurocomputing.
 
